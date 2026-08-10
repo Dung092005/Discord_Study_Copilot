@@ -1,0 +1,8 @@
+.env
+daily_briefing_state.json
+data/
+__pycache__/
+*.py[cod]
+.venv/
+*.sql.gz
+backups/

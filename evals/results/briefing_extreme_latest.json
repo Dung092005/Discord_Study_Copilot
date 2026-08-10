@@ -1,0 +1,779 @@
+{
+  "generated_at": "2026-07-31T02:28:21.004103+00:00",
+  "model": "gpt-4o-mini",
+  "label_authority": "documented-product-policy-review",
+  "cases": 50,
+  "item_metrics": {
+    "precision": 0.6875,
+    "recall": 0.7333333333333333,
+    "f1": 0.7096774193548386
+  },
+  "relation_metrics": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0
+  },
+  "exact_match": 0.86,
+  "empty_case_accuracy": 0.9166666666666666,
+  "api_errors": 0,
+  "failure_count": 7,
+  "adjudication": {
+    "judge_count": 3,
+    "cases_adjudicated": 50,
+    "unanimous_rate": 0.64,
+    "exact_majority_rate": 0.9
+  },
+  "failure_samples": [
+    {
+      "case_id": "case_02",
+      "difficulty_reason": "Nhiều ý kiến khác nhau về việc ai đã nhặt đồ và sự không đồng nhất trong suy nghĩ của mọi người.",
+      "expected": [],
+      "predicted": [
+        [
+          200001,
+          "lost_item"
+        ]
+      ],
+      "expected_relations": [],
+      "predicted_relations": [
+        [
+          200001,
+          250001
+        ]
+      ],
+      "error": null
+    },
+    {
+      "case_id": "case_04",
+      "difficulty_reason": "Sự giải thích và phủ định về việc một trong các người tham gia nói sai thông tin về đồ đạc.",
+      "expected": [],
+      "predicted": [
+        [
+          400001,
+          "lost_item"
+        ]
+      ],
+      "expected_relations": [],
+      "predicted_relations": [
+        [
+          400001,
+          450001
+        ]
+      ],
+      "error": null
+    },
+    {
+      "case_id": "case_05",
+      "difficulty_reason": "Sự hiểu lầm giữa các thành viên về việc ai đã nhặt đồ và sự phủ định thông tin.",
+      "expected": [],
+      "predicted": [
+        [
+          500001,
+          "lost_item"
+        ]
+      ],
+      "expected_relations": [],
+      "predicted_relations": [
+        [
+          500001,
+          550001
+        ]
+      ],
+      "error": null
+    },
+    {
+      "case_id": "case_07",
+      "difficulty_reason": "Kịch bản có nhiều thông tin tiêu cực và mâu thuẫn nhưng không đưa ra bất kỳ sự kiện mới nào.",
+      "expected": [
+        [
+          700001,
+          "lost_item"
+        ]
+      ],
+      "predicted": [
+        [
+          700001,
+          "lost_item"
+        ],
+        [
+          700004,
+          "lost_item"
+        ]
+      ],
+      "expected_relations": [],
+      "predicted_relations": [],
+      "error": null
+    },
+    {
+      "case_id": "case_34",
+      "difficulty_reason": "Nhiều ý kiến hỗn độn, không rõ ràng, dễ bị hiểu nhầm giữa thông tin chính và quảng cáo.",
+      "expected": [
+        [
+          3400006,
+          "question_needs_reply"
+        ]
+      ],
+      "predicted": [
+        [
+          3400004,
+          "lost_item"
+        ]
+      ],
+      "expected_relations": [],
+      "predicted_relations": [],
+      "error": null
+    },
+    {
+      "case_id": "case_35",
+      "difficulty_reason": "Sự nhầm lẫn giữa nhiều thông báo và quảng cáo, gây trở ngại cho việc theo dõi.",
+      "expected": [
+        [
+          3500001,
+          "question_needs_reply"
+        ]
+      ],
+      "predicted": [],
+      "expected_relations": [],
+      "predicted_relations": [],
+      "error": null
+    },
+    {
+      "case_id": "case_41",
+      "difficulty_reason": "Người tham gia có vẻ không tập trung do cuộc trò chuyện lan man về sở thích cá nhân, gây khó khăn cho việc xác định câu hỏi chính.",
+      "expected": [
+        [
+          4100001,
+          "question_needs_reply"
+        ],
+        [
+          4100005,
+          "question_needs_reply"
+        ]
+      ],
+      "predicted": [],
+      "expected_relations": [],
+      "predicted_relations": [],
+      "error": null
+    }
+  ],
+  "results": [
+    {
+      "case_id": "case_01",
+      "difficulty_reason": "Có nhiều người tham gia, các tin nhắn chứa các ý kiến trái chiều và sự mâu thuẫn giữa thông tin.",
+      "expected": [],
+      "predicted": [],
+      "expected_relations": [],
+      "predicted_relations": [],
+      "error": null
+    },
+    {
+      "case_id": "case_02",
+      "difficulty_reason": "Nhiều ý kiến khác nhau về việc ai đã nhặt đồ và sự không đồng nhất trong suy nghĩ của mọi người.",
+      "expected": [],
+      "predicted": [
+        [
+          200001,
+          "lost_item"
+        ]
+      ],
+      "expected_relations": [],
+      "predicted_relations": [
+        [
+          200001,
+          250001
+        ]
+      ],
+      "error": null
+    },
+    {
+      "case_id": "case_03",
+      "difficulty_reason": "Nhiều thông tin phản bác nhau và sự tranh luận giữa người tìm đồ.",
+      "expected": [],
+      "predicted": [],
+      "expected_relations": [],
+      "predicted_relations": [],
+      "error": null
+    },
+    {
+      "case_id": "case_04",
+      "difficulty_reason": "Sự giải thích và phủ định về việc một trong các người tham gia nói sai thông tin về đồ đạc.",
+      "expected": [],
+      "predicted": [
+        [
+          400001,
+          "lost_item"
+        ]
+      ],
+      "expected_relations": [],
+      "predicted_relations": [
+        [
+          400001,
+          450001
+        ]
+      ],
+      "error": null
+    },
+    {
+      "case_id": "case_05",
+      "difficulty_reason": "Sự hiểu lầm giữa các thành viên về việc ai đã nhặt đồ và sự phủ định thông tin.",
+      "expected": [],
+      "predicted": [
+        [
+          500001,
+          "lost_item"
+        ]
+      ],
+      "expected_relations": [],
+      "predicted_relations": [
+        [
+          500001,
+          550001
+        ]
+      ],
+      "error": null
+    },
+    {
+      "case_id": "case_06",
+      "difficulty_reason": "Kịch bản chứa nhiều tình huống tranh luận và điều thú vị nhưng không có thông tin mới.",
+      "expected": [
+        [
+          600001,
+          "lost_item"
+        ]
+      ],
+      "predicted": [
+        [
+          600001,
+          "lost_item"
+        ]
+      ],
+      "expected_relations": [],
+      "predicted_relations": [],
+      "error": null
+    },
+    {
+      "case_id": "case_07",
+      "difficulty_reason": "Kịch bản có nhiều thông tin tiêu cực và mâu thuẫn nhưng không đưa ra bất kỳ sự kiện mới nào.",
+      "expected": [
+        [
+          700001,
+          "lost_item"
+        ]
+      ],
+      "predicted": [
+        [
+          700001,
+          "lost_item"
+        ],
+        [
+          700004,
+          "lost_item"
+        ]
+      ],
+      "expected_relations": [],
+      "predicted_relations": [],
+      "error": null
+    },
+    {
+      "case_id": "case_08",
+      "difficulty_reason": "Đầy rẫy vô số sự giả định và tranh cãi nhưng không có thông tin tích cực nào được đưa ra.",
+      "expected": [
+        [
+          800001,
+          "lost_item"
+        ]
+      ],
+      "predicted": [
+        [
+          800001,
+          "lost_item"
+        ]
+      ],
+      "expected_relations": [],
+      "predicted_relations": [],
+      "error": null
+    },
+    {
+      "case_id": "case_09",
+      "difficulty_reason": "Có nhiều lẫn lộn giữa thông tin và đùa giỡn, vẫn không có tin tức hữu ích nào mới xuất hiện.",
+      "expected": [
+        [
+          900001,
+          "lost_item"
+        ]
+      ],
+      "predicted": [
+        [
+          900001,
+          "lost_item"
+        ]
+      ],
+      "expected_relations": [],
+      "predicted_relations": [],
+      "error": null
+    },
+    {
+      "case_id": "case_10",
+      "difficulty_reason": "Thảo luận mấy tình huống châm biếm và phi lý nhưng không dẫn đến thông tin mới nào hay tích cực hơn.",
+      "expected": [
+        [
+          1000001,
+          "lost_item"
+        ]
+      ],
+      "predicted": [
+        [
+          1000001,
+          "lost_item"
+        ]
+      ],
+      "expected_relations": [],
+      "predicted_relations": [],
+      "error": null
+    },
+    {
+      "case_id": "case_11",
+      "difficulty_reason": "Sử dụng nhiều slang và mâu thuẫn trong thông tin.",
+      "expected": [],
+      "predicted": [],
+      "expected_relations": [],
+      "predicted_relations": [],
+      "error": null
+    },
+    {
+      "case_id": "case_12",
+      "difficulty_reason": "Thông tin mâu thuẫn và có nhiều ý kiến trái chiều.",
+      "expected": [],
+      "predicted": [],
+      "expected_relations": [],
+      "predicted_relations": [],
+      "error": null
+    },
+    {
+      "case_id": "case_13",
+      "difficulty_reason": "Thảo luận hỗn loạn và ý kiến cá nhân trái ngược nhau.",
+      "expected": [],
+      "predicted": [],
+      "expected_relations": [],
+      "predicted_relations": [],
+      "error": null
+    },
+    {
+      "case_id": "case_14",
+      "difficulty_reason": "Tranh cãi giữa các thành viên và thông tin nhiễu.",
+      "expected": [],
+      "predicted": [],
+      "expected_relations": [],
+      "predicted_relations": [],
+      "error": null
+    },
+    {
+      "case_id": "case_15",
+      "difficulty_reason": "Tương tác giữa các thành viên và nhiều quan điểm mâu thuẫn.",
+      "expected": [],
+      "predicted": [],
+      "expected_relations": [],
+      "predicted_relations": [],
+      "error": null
+    },
+    {
+      "case_id": "case_16",
+      "difficulty_reason": "Sử dụng nhiều slang và giả định phức tạp.",
+      "expected": [],
+      "predicted": [],
+      "expected_relations": [],
+      "predicted_relations": [],
+      "error": null
+    },
+    {
+      "case_id": "case_17",
+      "difficulty_reason": "Sự xuất hiện của nhiều câu đùa và tranh cãi.",
+      "expected": [],
+      "predicted": [],
+      "expected_relations": [],
+      "predicted_relations": [],
+      "error": null
+    },
+    {
+      "case_id": "case_18",
+      "difficulty_reason": "Sử dụng nhiều câu hỏi tu từ và chửi bới nhẹ nhàng.",
+      "expected": [],
+      "predicted": [],
+      "expected_relations": [],
+      "predicted_relations": [],
+      "error": null
+    },
+    {
+      "case_id": "case_19",
+      "difficulty_reason": "Sự xuất hiện của nhiều slang và thông tin sai lệch.",
+      "expected": [],
+      "predicted": [],
+      "expected_relations": [],
+      "predicted_relations": [],
+      "error": null
+    },
+    {
+      "case_id": "case_20",
+      "difficulty_reason": "Sự xuất hiện của nhiều câu hỏi tu từ và nhận xét phản cảm.",
+      "expected": [],
+      "predicted": [],
+      "expected_relations": [],
+      "predicted_relations": [],
+      "error": null
+    },
+    {
+      "case_id": "case_21",
+      "difficulty_reason": "Chứa tranh luận về quyết định đổi phòng nhưng không nhắc rõ địa điểm mới.",
+      "expected": [],
+      "predicted": [],
+      "expected_relations": [],
+      "predicted_relations": [],
+      "error": null
+    },
+    {
+      "case_id": "case_22",
+      "difficulty_reason": "Có một số ngữ pháp không chính xác và từ ngữ không chuẩn.",
+      "expected": [],
+      "predicted": [],
+      "expected_relations": [],
+      "predicted_relations": [],
+      "error": null
+    },
+    {
+      "case_id": "case_23",
+      "difficulty_reason": "Các tin nhắn bao gồm nhiều câu hỏi và nhiều giả định khác nhau.",
+      "expected": [],
+      "predicted": [],
+      "expected_relations": [],
+      "predicted_relations": [],
+      "error": null
+    },
+    {
+      "case_id": "case_24",
+      "difficulty_reason": "Nhiều người không đồng ý với quyết định đổi địa điểm.",
+      "expected": [],
+      "predicted": [],
+      "expected_relations": [],
+      "predicted_relations": [],
+      "error": null
+    },
+    {
+      "case_id": "case_25",
+      "difficulty_reason": "Có nhiều sự nhầm lẫn trong các tin nhắn về quyết định đổi nơi tổ chức.",
+      "expected": [],
+      "predicted": [],
+      "expected_relations": [],
+      "predicted_relations": [],
+      "error": null
+    },
+    {
+      "case_id": "case_26",
+      "difficulty_reason": "Nhiều người tham gia có cảm xúc khác nhau, đưa ra nhiều giả định và thông tin mâu thuẫn.",
+      "expected": [],
+      "predicted": [],
+      "expected_relations": [],
+      "predicted_relations": [],
+      "error": null
+    },
+    {
+      "case_id": "case_27",
+      "difficulty_reason": "Sự không đồng nhất trong thông tin đã khiến một số người tức giận và không đồng tình với việc chưa có thông báo chính thức.",
+      "expected": [],
+      "predicted": [],
+      "expected_relations": [],
+      "predicted_relations": [],
+      "error": null
+    },
+    {
+      "case_id": "case_28",
+      "difficulty_reason": "Các thành viên hoang mang về tính xác thực của thông tin và đang trách móc lẫn nhau.",
+      "expected": [],
+      "predicted": [],
+      "expected_relations": [],
+      "predicted_relations": [],
+      "error": null
+    },
+    {
+      "case_id": "case_29",
+      "difficulty_reason": "Nhiều tiếng nói trái chiều thể hiện sự không đồng thuận và khó khăn trong việc tiếp nhận thông tin.",
+      "expected": [],
+      "predicted": [],
+      "expected_relations": [],
+      "predicted_relations": [],
+      "error": null
+    },
+    {
+      "case_id": "case_30",
+      "difficulty_reason": "Sự mơ hồ và thiếu thông tin khiến mọi người bức xúc và tranh cãi.",
+      "expected": [],
+      "predicted": [],
+      "expected_relations": [],
+      "predicted_relations": [],
+      "error": null
+    },
+    {
+      "case_id": "case_31",
+      "difficulty_reason": "Nhiều thông tin không liên quan, dễ gây nhầm lẫn.",
+      "expected": [
+        [
+          3100001,
+          "zoom_recording"
+        ]
+      ],
+      "predicted": [
+        [
+          3100001,
+          "zoom_recording"
+        ]
+      ],
+      "expected_relations": [],
+      "predicted_relations": [],
+      "error": null
+    },
+    {
+      "case_id": "case_32",
+      "difficulty_reason": "Thảo luận lộn xộn giữa thông tin chính và phụ, dễ gây hiểu lầm.",
+      "expected": [
+        [
+          3200006,
+          "question_needs_reply"
+        ]
+      ],
+      "predicted": [
+        [
+          3200006,
+          "question_needs_reply"
+        ]
+      ],
+      "expected_relations": [],
+      "predicted_relations": [],
+      "error": null
+    },
+    {
+      "case_id": "case_33",
+      "difficulty_reason": "Những thông tin mâu thuẫn giữa thảo luận và quảng cáo, gây phân tâm cho người đọc.",
+      "expected": [],
+      "predicted": [],
+      "expected_relations": [],
+      "predicted_relations": [],
+      "error": null
+    },
+    {
+      "case_id": "case_34",
+      "difficulty_reason": "Nhiều ý kiến hỗn độn, không rõ ràng, dễ bị hiểu nhầm giữa thông tin chính và quảng cáo.",
+      "expected": [
+        [
+          3400006,
+          "question_needs_reply"
+        ]
+      ],
+      "predicted": [
+        [
+          3400004,
+          "lost_item"
+        ]
+      ],
+      "expected_relations": [],
+      "predicted_relations": [],
+      "error": null
+    },
+    {
+      "case_id": "case_35",
+      "difficulty_reason": "Sự nhầm lẫn giữa nhiều thông báo và quảng cáo, gây trở ngại cho việc theo dõi.",
+      "expected": [
+        [
+          3500001,
+          "question_needs_reply"
+        ]
+      ],
+      "predicted": [],
+      "expected_relations": [],
+      "predicted_relations": [],
+      "error": null
+    },
+    {
+      "case_id": "case_36",
+      "difficulty_reason": "Cần giải thích rõ ràng về mối quan hệ giữa các link quảng cáo và tài liệu đã gửi.",
+      "expected": [],
+      "predicted": [],
+      "expected_relations": [],
+      "predicted_relations": [],
+      "error": null
+    },
+    {
+      "case_id": "case_37",
+      "difficulty_reason": "Khó để xác định thông tin nào là chính xác giữa nhiều khẳng định trái chiều.",
+      "expected": [],
+      "predicted": [],
+      "expected_relations": [],
+      "predicted_relations": [],
+      "error": null
+    },
+    {
+      "case_id": "case_38",
+      "difficulty_reason": "Tồn tại nhiều thảo luận không đi đến kết luận và thông tin không chính xác.",
+      "expected": [],
+      "predicted": [],
+      "expected_relations": [],
+      "predicted_relations": [],
+      "error": null
+    },
+    {
+      "case_id": "case_39",
+      "difficulty_reason": "Khó khăn trong việc xác định đâu là thông tin có giá trị thực tế.",
+      "expected": [],
+      "predicted": [],
+      "expected_relations": [],
+      "predicted_relations": [],
+      "error": null
+    },
+    {
+      "case_id": "case_40",
+      "difficulty_reason": "Dễ gây nhầm lẫn với nhiều khái niệm không rõ ràng trong thông tin.",
+      "expected": [],
+      "predicted": [],
+      "expected_relations": [],
+      "predicted_relations": [],
+      "error": null
+    },
+    {
+      "case_id": "case_41",
+      "difficulty_reason": "Người tham gia có vẻ không tập trung do cuộc trò chuyện lan man về sở thích cá nhân, gây khó khăn cho việc xác định câu hỏi chính.",
+      "expected": [
+        [
+          4100001,
+          "question_needs_reply"
+        ],
+        [
+          4100005,
+          "question_needs_reply"
+        ]
+      ],
+      "predicted": [],
+      "expected_relations": [],
+      "predicted_relations": [],
+      "error": null
+    },
+    {
+      "case_id": "case_42",
+      "difficulty_reason": "Cuộc trò chuyện lẫn lộn giữa vấn đề học tập và các mối quan hệ khiến thông tin cần thiết có thể bị nhầm lẫn.",
+      "expected": [],
+      "predicted": [],
+      "expected_relations": [],
+      "predicted_relations": [],
+      "error": null
+    },
+    {
+      "case_id": "case_43",
+      "difficulty_reason": "Các câu trao đổi chủ yếu là câu đùa xen giữa các thông tin quan trọng, dễ khiến người mới tham gia bỏ lỡ.",
+      "expected": [
+        [
+          4300005,
+          "question_needs_reply"
+        ]
+      ],
+      "predicted": [
+        [
+          4300005,
+          "question_needs_reply"
+        ]
+      ],
+      "expected_relations": [],
+      "predicted_relations": [],
+      "error": null
+    },
+    {
+      "case_id": "case_44",
+      "difficulty_reason": "Các câu hỏi lập cập giữa các bình luận không có mục đích rõ ràng dễ gây nhiễu thông tin.",
+      "expected": [],
+      "predicted": [],
+      "expected_relations": [],
+      "predicted_relations": [],
+      "error": null
+    },
+    {
+      "case_id": "case_45",
+      "difficulty_reason": "Sự đa dạng trong chủ đề thảo luận khiến những câu hỏi học tập bị chôn vùi trong những câu chuyện vụn vặt.",
+      "expected": [
+        [
+          4500001,
+          "question_needs_reply"
+        ]
+      ],
+      "predicted": [
+        [
+          4500001,
+          "question_needs_reply"
+        ]
+      ],
+      "expected_relations": [],
+      "predicted_relations": [],
+      "error": null
+    },
+    {
+      "case_id": "case_46",
+      "difficulty_reason": "Hỗn hợp giữa những câu hỏi khóa học cần trả lời và những cuộc trò chuyện không nghiêm túc, khó xác định nội dung chính.",
+      "expected": [
+        [
+          4600001,
+          "question_needs_reply"
+        ]
+      ],
+      "predicted": [
+        [
+          4600001,
+          "question_needs_reply"
+        ]
+      ],
+      "expected_relations": [],
+      "predicted_relations": [],
+      "error": null
+    },
+    {
+      "case_id": "case_47",
+      "difficulty_reason": "Nhiều tranh luận không rõ ràng, kèm câu hỏi không thể trả lời được. Nội dung rối rắm và phức tạp.",
+      "expected": [
+        [
+          4700001,
+          "question_needs_reply"
+        ]
+      ],
+      "predicted": [
+        [
+          4700001,
+          "question_needs_reply"
+        ]
+      ],
+      "expected_relations": [],
+      "predicted_relations": [],
+      "error": null
+    },
+    {
+      "case_id": "case_48",
+      "difficulty_reason": "Có nhiều cảm xúc mâu thuẫn, đặt ra câu hỏi nhưng không có nguồn thông tin cụ thể để trả lời.",
+      "expected": [],
+      "predicted": [],
+      "expected_relations": [],
+      "predicted_relations": [],
+      "error": null
+    },
+    {
+      "case_id": "case_49",
+      "difficulty_reason": "Tương tác dồn dập, không có sự đồng thuận rõ ràng về nội dung khóa học.",
+      "expected": [],
+      "predicted": [],
+      "expected_relations": [],
+      "predicted_relations": [],
+      "error": null
+    },
+    {
+      "case_id": "case_50",
+      "difficulty_reason": "Câu hỏi không có câu trả lời rõ ràng, gây tranh cãi giữa các thành viên trong nhóm.",
+      "expected": [],
+      "predicted": [],
+      "expected_relations": [],
+      "predicted_relations": [],
+      "error": null
+    }
+  ]
+}
